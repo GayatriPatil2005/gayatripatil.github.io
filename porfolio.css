@@ -1,0 +1,160 @@
+body{
+    margin: 0;
+    font-family: 'Poppins',sans-serif;
+    background-color: #f9f9f9;
+    color: black;
+    line-height: 1.6;
+}
+/* navbar */
+.navbar{
+    background-color: #e4e4e4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color:black;
+    font-weight: 500;
+}
+
+.nav-links a:hover{
+    text-decoration: none;
+}
+
+/* Hero section */
+.hero{
+    padding: 50px 0;
+}
+
+.hero-container{
+    display: flex;
+    align-items: center;
+     gap: 40px; /*space betn image n text */
+}
+
+.hero-image{
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.hero-image img{
+    width: 100%;
+    height:  100%;
+    object-fit: cover; /*photo fits perfectly*/
+    object-position: center; /*image face sets at the center*/
+}
+
+.hero-content h2{
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.hero-buttons a {
+    padding: 10px 18px;
+    margin-right: 10px;
+    border: none;
+    background-color: #e0e0e0;
+    cursor: pointer;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* about section */
+.about{
+    text-align: left;
+    padding: 3rem 1rem;
+}
+
+.skills{
+    margin: 1rem 0;
+}
+
+.skills span{
+    background-color:#e4e4e4;;
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+    margin: 0 0.3rem;
+}
+
+/* projects section */
+.projects{
+    
+    padding: 3rem 1rem;
+    text-align: left;
+}
+
+.projects-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.project-card1{
+    background-color: #f4f4fb;
+    padding: 1.5rem;
+    border-radius: 10px;
+    width: 250px;
+}
+
+.project-card2{
+    background-color: #f4f4fb;
+    padding: 1.5rem;
+    border-radius: 10px;
+    width: 250px;
+}
+
+.project-card3{
+    background-color: #f4f4fb;
+    padding: 1.5rem;
+    border-radius: 10px;
+    width: 250px;
+}
+
+/* contact section */
+.contact{
+    text-align: left;
+    padding: 3rem 1rem;
+}
+
+.contact a {
+    color: black;
+    text-decoration: none;
+}
+
+.contact-icons i{
+    font-size: 35px;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-icons i:hover{
+    transform: scale(1.2);
+    color: #555;
+}
+
+/* footer */
+footer{
+    background-color:#e4e4e4;;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
